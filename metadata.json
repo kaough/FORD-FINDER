@@ -1,0 +1,5 @@
+{
+  "name": "Ford & Lincoln Sales Assistant",
+  "description": "A daily briefing tool for car sales professionals, generating summaries, emails, and social media posts based on the latest Ford and Lincoln news.",
+  "requestFramePermissions": []
+}
